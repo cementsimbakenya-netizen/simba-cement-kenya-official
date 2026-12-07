@@ -1,4 +1,4 @@
-const WHATSAPP='254784721449';
+const WHATSAPP='254780846593';
 const SITE='https://simbakenyacement.com';
 const products=[
  {id:1,name:'Simba Cement 32.5R',price:550,description:'Reliable general-purpose cement for everyday construction.',image:'https://i.postimg.cc/MH7VkgNJ/Screenshot-2026-09-01-205350.png',url:`${SITE}/product/simba-cement-32-5r/`},
